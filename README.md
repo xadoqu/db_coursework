@@ -16,3 +16,16 @@ University database coursework project implementing a normalized relational data
 * Containerization: Docker & Docker Compose
 
 ---
+
+## Docker Compose 
+The entire environment (PostgreSQL database, schema migrations, seed data, and automated xUnit integration tests) runs with a single command.
+
+* Clone the repository:
+```
+git clone https://github.com/xadoqu/db_coursework.git
+cd db_coursework
+```
+* Build and start the containers:
+```
+docker-compose up --build
+```
